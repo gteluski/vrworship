@@ -1,5 +1,19 @@
 <?php
 
+// Carrega as variáveis do .env (se ainda não carregadas)
+$envPath = __DIR__ . '/../.env';
+if (file_exists($envPath) && !getenv('DB_HOST')) {
+    $lines = file($envPath, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+    foreach ($lines as $line) {
+        $line = trim($line);
+        if ($line === '' || $line[0] === '#') continue;
+        if (strpos($line, '=') !== false) {
+            list($key, $value) = explode('=', $line, 2);
+            putenv(trim($key) . '=' . trim($value));
+        }
+    }
+}
+
 // Lê as configurações do arquivo database.php
 $config = require_once __DIR__ . '/../config/database.php';
 
