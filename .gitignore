@@ -1,0 +1,7 @@
+.env
+.DS_Store
+.thumbnail
+*.dc.html
+tweaks-panel.jsx
+support.js
+uploads/

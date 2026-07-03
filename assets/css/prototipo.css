@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    background: #1d3028;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2e4e41;
+    border-radius: 3px;
+}
+
+input::placeholder {
+    color: #8fa392;
+}
+
+select option {
+    background: #1d3028;
+    color: #f6f4f1;
+}
+
+/* Animations */
+@keyframes lv-fadein {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes lv-toast {
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    12% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    88% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes lv-blob1 {
+    0%, 100% {
+        transform: translate(-6%, -4%) scale(1);
+        border-radius: 42% 58% 63% 37% / 41% 47% 53% 59%;
+    }
+    50% {
+        transform: translate(4%, 6%) scale(1.08);
+        border-radius: 58% 42% 37% 63% / 55% 60% 40% 45%;
+    }
+}
+
+@keyframes lv-blob2 {
+    0%, 100% {
+        transform: translate(5%, 3%) scale(1);
+        border-radius: 63% 37% 41% 59% / 47% 53% 47% 53%;
+    }
+    50% {
+        transform: translate(-5%, -5%) scale(1.1);
+        border-radius: 40% 60% 55% 45% / 60% 45% 55% 40%;
+    }
+}
+
+@keyframes lv-blob3 {
+    0%, 100% {
+        transform: translate(-3%, 5%) scale(1);
+        border-radius: 50% 50% 40% 60% / 55% 45% 55% 45%;
+    }
+    50% {
+        transform: translate(6%, -4%) scale(1.06);
+        border-radius: 60% 40% 55% 45% / 45% 55% 45% 55%;
+    }
+}
